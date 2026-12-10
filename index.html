@@ -46,10 +46,13 @@ nav .wrap{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap;padding:10
 nav b{font:800 19px Nunito,sans-serif;margin-right:auto}
 nav a{font:700 14px "Nunito Sans",sans-serif;text-decoration:none;padding:8px 0}
 nav a.call{color:var(--hot)}
+@media(max-width:600px){nav b{flex-basis:100%}nav .wrap{gap:2px 16px;padding-bottom:6px}nav a{padding:6px 0}.lg{display:none}}
+@media(min-width:601px){.sm{display:none}}
+@media(max-width:360px){nav .wrap{gap:2px 12px}}
 </style>
 <nav aria-label="Sections"><div class="wrap">
   <b>Justice for Nikki</b>
-  <a href="#tips" class="call">Submit a tip</a><a href="#look">What to look for</a><a href="#nikki">Nikki</a><a href="#case">Timeline</a><a href="documents.html">Documents</a>
+  <a href="#tips" class="call"><span class="lg">Submit a tip</span><span class="sm">Tips</span></a><a href="#look"><span class="lg">What to look for</span><span class="sm">Look for</span></a><a href="#nikki">Nikki</a><a href="#case">Timeline</a><a href="documents.html"><span class="lg">Documents</span><span class="sm">Docs</span></a>
 </div></nav>
 
 <style>

@@ -40,6 +40,9 @@ nav .wrap{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap;padding:10
 nav b{font:800 19px Nunito,sans-serif;margin-right:auto}nav b a{text-decoration:none;font:inherit}
 nav a{font:700 14px "Nunito Sans",sans-serif;text-decoration:none;padding:8px 0}
 nav a.call{color:var(--hot)}
+@media(max-width:600px){nav b{flex-basis:100%}nav .wrap{gap:2px 16px;padding-bottom:6px}nav a{padding:6px 0}.lg{display:none}}
+@media(min-width:601px){.sm{display:none}}
+@media(max-width:360px){nav .wrap{gap:2px 12px}}
 .top{background:linear-gradient(160deg,var(--sage) 0%,light-dark(#8e9f80,#45533d) 100%);color:#fff}
 .top h1{font-size:clamp(34px,5vw,58px);line-height:1.05;margin:0 0 12px;font-weight:800}
 .top p{max-width:70ch;margin:0 0 10px}
@@ -74,7 +77,7 @@ nav a.call{color:var(--hot)}
 </style>
 <nav aria-label="Sections"><div class="wrap">
   <b><a href="index.html">Justice for Nikki</a></b>
-  <a href="index.html#tips" class="call">Submit a tip</a><a href="index.html#case">Timeline</a><a href="#y2023">2023</a><a href="#y2024">2024</a><a href="#y2025">2025</a><a href="#y2026">2026</a>
+  <a href="index.html#tips" class="call"><span class="lg">Submit a tip</span><span class="sm">Tips</span></a><a href="index.html#case">Timeline</a><a href="#y2023">2023</a><a href="#y2024">2024</a><a href="#y2025">2025</a><a href="#y2026">2026</a>
 </div></nav>
 <header class="top band"><div class="wrap"><div>
   <h1>The documents</h1>
